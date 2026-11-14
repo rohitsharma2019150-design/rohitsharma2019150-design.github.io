@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        if (localStorage.getItem('ht-theme-v2') === 'dark') {
+          document.documentElement.classList.add('dark')
+        }
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AF%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta id="theme-color" name="theme-color" content="#f9fffc" />
+    <meta
+      name="description"
+      content="Excel-style habit tracker with strict real-date logging, streaks and glowing analytics. All data stays on your device."
+    />
+    <!-- iOS install support -->
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Habits" />
+    <title>Habit Tracker — Daily Progress</title>
+    <script type="module" crossorigin src="/assets/index-BRWwecZu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CW32I5So.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
