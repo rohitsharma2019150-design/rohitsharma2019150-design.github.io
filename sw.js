@@ -1,5 +1,5 @@
 /* Habit Tracker service worker — offline-first, local-only app. */
-const CACHE = 'habit-tracker-v2.4'
+const CACHE = 'habit-tracker-v2.5.1'
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png']
 
 self.addEventListener('install', (event) => {
